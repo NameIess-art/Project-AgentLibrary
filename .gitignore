@@ -1,0 +1,16 @@
+﻿# build output
+**/target/
+**/dist/
+**/node_modules/
+**/tmp/
+**/storage/
+
+# IDE
+**/.idea/
+**/*.iml
+
+# logs and local files
+*.log
+*.tmp
+*.bak
+.env
